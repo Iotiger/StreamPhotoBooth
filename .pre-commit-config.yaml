@@ -33,3 +33,4 @@ repos:
       - id: mypy
         additional_dependencies: [django-stubs, djangorestframework-stubs]
         args: [--ignore-missing-imports]
+
