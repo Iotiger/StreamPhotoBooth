@@ -92,7 +92,6 @@ This project serves as a secure, automated bridge between EMR systems (like Epic
 4. **Configure environment variables**
    ```bash
    cp env.example .env
-   # Edit .env with your configuration
    ```
 
 5. **Run database migrations**
