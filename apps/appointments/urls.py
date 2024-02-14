@@ -31,3 +31,4 @@ urlpatterns = [
     path('<int:appointment_pk>/sync/', views.trigger_appointment_sync, name='trigger-appointment-sync'),
     path('<int:appointment_pk>/sync-logs/', views.AppointmentSyncLogListView.as_view(), name='appointment-sync-log-list'),
 ]
+
