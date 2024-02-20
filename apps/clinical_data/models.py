@@ -479,3 +479,4 @@ class ClinicalDataSyncLog(models.Model):
     
     def __str__(self):
         return f"{self.patient.full_name} - {self.data_type} - {self.sync_type} - {self.status}"
+
