@@ -27,3 +27,4 @@ urlpatterns = [
     # Audit Logs
     path('audit-logs/', views.AuditLogListView.as_view(), name='audit-log-list'),
 ]
+
