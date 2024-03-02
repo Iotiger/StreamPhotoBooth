@@ -27,3 +27,4 @@ urlpatterns = [
     path('error-logs/', views.FhirErrorLogListView.as_view(), name='fhir-error-log-list'),
     path('error-logs/<int:pk>/', views.FhirErrorLogDetailView.as_view(), name='fhir-error-log-detail'),
 ]
+
