@@ -96,3 +96,4 @@ class NotificationLogSerializer(serializers.ModelSerializer):
             'response_data', 'error_message', 'timestamp'
         ]
         read_only_fields = ['id', 'timestamp']
+
