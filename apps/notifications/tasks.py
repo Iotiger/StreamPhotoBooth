@@ -197,3 +197,4 @@ def cleanup_old_notifications(self, days_old=30):
     except Exception as e:
         logger.error("Failed to cleanup old notifications", error=str(e))
         raise
+
