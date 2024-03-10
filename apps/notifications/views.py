@@ -135,3 +135,4 @@ def send_bulk_notifications(request):
         'error_count': len(errors),
         'errors': errors
     }, status=status.HTTP_201_CREATED)
+
