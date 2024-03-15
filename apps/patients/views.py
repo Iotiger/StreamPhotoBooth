@@ -167,3 +167,4 @@ class PatientSyncLogListView(generics.ListAPIView):
     
     def get_queryset(self):
         return PatientSyncLog.objects.filter(patient_id=self.kwargs['patient_pk'])
+
