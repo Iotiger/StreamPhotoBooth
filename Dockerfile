@@ -38,3 +38,4 @@ EXPOSE 8000
 # Default command
 CMD ["gunicorn", "--bind", "0.0.0.0:8000", "telemedicine_emr.wsgi:application"]
 
+
