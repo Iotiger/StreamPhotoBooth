@@ -188,3 +188,4 @@ class FhirIntegrationAPITest(APITestCase):
         self.assertIn('task_id', response.data)
         mock_task.assert_called_once()
 
+
