@@ -319,3 +319,4 @@ class AppointmentSyncLog(models.Model):
     def __str__(self):
         return f"{self.appointment} - {self.sync_type} - {self.status}"
 
+
