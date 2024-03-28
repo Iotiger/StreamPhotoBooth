@@ -32,3 +32,4 @@ urlpatterns = [
     path('<int:appointment_pk>/sync-logs/', views.AppointmentSyncLogListView.as_view(), name='appointment-sync-log-list'),
 ]
 
+
