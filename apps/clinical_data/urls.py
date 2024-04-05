@@ -34,3 +34,4 @@ urlpatterns = [
     path('sync-logs/', views.ClinicalDataSyncLogListView.as_view(), name='clinical-data-sync-log-list'),
 ]
 
+
