@@ -425,3 +425,4 @@ class FhirResourceManager:
             logger.error("Appointment sync failed", error=str(e))
             raise
 
+
