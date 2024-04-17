@@ -112,3 +112,4 @@ class HealthCheck(models.Model):
     def __str__(self):
         return f"{self.check_name}: {self.get_status_display()}"
 
+
