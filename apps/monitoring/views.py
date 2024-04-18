@@ -335,3 +335,4 @@ def active_alerts(request):
             'timestamp': timezone.now().isoformat()
         }, status=500)
 
+
