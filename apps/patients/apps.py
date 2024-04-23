@@ -6,3 +6,4 @@ class PatientsConfig(AppConfig):
     name = 'apps.patients'
     verbose_name = 'Patients'
 
+
