@@ -92,3 +92,4 @@ class PatientSyncLogSerializer(serializers.ModelSerializer):
         ]
         read_only_fields = ['id', 'started_at']
 
+
