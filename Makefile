@@ -70,3 +70,4 @@ run-celery-beat:
 	celery -A telemedicine_emr beat --loglevel=info
 
 
+
