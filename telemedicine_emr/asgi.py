@@ -16,3 +16,4 @@ os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'telemedicine_emr.settings')
 application = get_asgi_application()
 
 
+
