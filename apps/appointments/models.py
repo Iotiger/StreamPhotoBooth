@@ -320,3 +320,4 @@ class AppointmentSyncLog(models.Model):
         return f"{self.appointment} - {self.sync_type} - {self.status}"
 
 
+
