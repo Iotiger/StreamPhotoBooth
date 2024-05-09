@@ -18,3 +18,4 @@ class AuditLogSerializer(serializers.ModelSerializer):
         read_only_fields = ['id', 'timestamp']
 
 
+
