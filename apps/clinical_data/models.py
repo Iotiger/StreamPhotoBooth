@@ -481,3 +481,4 @@ class ClinicalDataSyncLog(models.Model):
         return f"{self.patient.full_name} - {self.data_type} - {self.sync_type} - {self.status}"
 
 
+
