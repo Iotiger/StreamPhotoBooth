@@ -113,3 +113,4 @@ class HealthCheck(models.Model):
         return f"{self.check_name}: {self.get_status_display()}"
 
 
+
