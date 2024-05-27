@@ -336,3 +336,4 @@ def active_alerts(request):
         }, status=500)
 
 
+
