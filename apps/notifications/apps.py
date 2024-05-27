@@ -7,3 +7,4 @@ class NotificationsConfig(AppConfig):
     verbose_name = 'Notifications'
 
 
+
