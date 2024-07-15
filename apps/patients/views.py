@@ -170,3 +170,4 @@ class PatientSyncLogListView(generics.ListAPIView):
 
 
 
+
