@@ -98,3 +98,4 @@ class PatientSyncLogSerializer(serializers.ModelSerializer):
 
 
 
+
