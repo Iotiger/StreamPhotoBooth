@@ -15,3 +15,4 @@ class NotificationsConfig(AppConfig):
 
 
 
+
